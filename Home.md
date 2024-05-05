@@ -1,6 +1,8 @@
-## INFORMAÇÕES
+# INFORMAÇÕES
 👋 Olá, Seja Bem-Vindo(a)!
-Nesse repositório será feita as entregas individuais do trabalho de projeto de software!
+Nesse repositório será feita as  minhas entregas individuais do trabalho de projeto de software!
 
-## AUTOR
+# AUTOR
 Nome: Gabriel Forster Souza | RA: 10409702
+
+# GRUPO
