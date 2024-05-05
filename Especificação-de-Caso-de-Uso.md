@@ -1,5 +1,3 @@
-## ESPECIFICAÇÃO DE CASO DE USO
-
 Aqui será inserido a especificação do caso de uso finalizar compra!
 Segue o arquivo .pdf
 
