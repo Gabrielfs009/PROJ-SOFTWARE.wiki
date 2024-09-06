@@ -1,11 +1,14 @@
-# INFORMAÇÕES
-👋 Olá, Seja Bem-Vindo(a)!
-Nesse repositório será feita as  minhas entregas individuais do trabalho de projeto de software!
+# **Projeto de Software**
 
-AUTOR
-* Nome: Gabriel Forster Souza | RA: 10409702
+**👋 Olá, Seja Bem-Vindo(a)!**
 
-GRUPO:
-* Nome: Gabriel Forster Souza | RA: 10409702
-* Nome: Rodrigo Mello de Campos Silva | RA:10409316
-* Nome: Vitor Leandro Machado | RA: 10409358
+**Aqui será colocado as entrgas do projeto para aula de projeto de software**
+
+
+## **🎓 Integrantes:**
+
+Nome: Gabriel Forster Souza | RA: 10409702
+
+
+## **Tema:**
+E-COMMERCE
