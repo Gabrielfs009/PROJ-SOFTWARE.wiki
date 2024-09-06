@@ -17,6 +17,7 @@ Nome Completo: Gabriel Forster Souza
 
 • Anhembi Morumbi (Superior - Incompleto)
 
+
 • Universidade Presbiteriana Mackenzie (Superior - Cursando)
 
 ## *Cursos:*
@@ -34,3 +35,5 @@ Nome Completo: Gabriel Forster Souza
 • Inglês Intermediário
 
 • Pacote Office Avançado
+
+[CV.-.Gabriel.Forster.Souza.pdf](https://github.com/user-attachments/files/16909360/CV.-.Gabriel.Forster.Souza.pdf)
