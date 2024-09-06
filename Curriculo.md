@@ -36,4 +36,5 @@ Nome Completo: Gabriel Forster Souza
 
 • Pacote Office Avançado
 
+## **Arquivo PDF**
 [CV.-.Gabriel.Forster.Souza.pdf](https://github.com/user-attachments/files/16909360/CV.-.Gabriel.Forster.Souza.pdf)
