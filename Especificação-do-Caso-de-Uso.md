@@ -1,4 +1,4 @@
-## # Caso de Uso 1: Realizar Pagamento
+## **Caso de Uso 1: Realizar Pagamento**
 Ator Principal: Cliente
 Atores Secundários: Sistema de Pagamento
 Descrição: O cliente, após adicionar produtos ao carrinho, deseja finalizar a compra realizando o pagamento.
@@ -15,7 +15,7 @@ Fluxo Alternativo:
 
 Erro no pagamento: Se o sistema de pagamento não validar as informações (ex: saldo insuficiente ou erro nos dados), o sistema informa o cliente sobre o erro, permitindo que ele tente novamente ou escolha outro método de pagamento.
 
-## # Caso de Uso 2: Gerenciar Estoque
+## **Caso de Uso 2: Gerenciar Estoque**
 Ator Principal: Admin (Administrador)
 Descrição: O administrador da loja precisa gerenciar os níveis de estoque dos produtos disponíveis para venda.
 Fluxo Principal:
