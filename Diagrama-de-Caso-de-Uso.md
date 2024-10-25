@@ -3,7 +3,7 @@
 ![Diagrama de Caso de Uso](https://github.com/user-attachments/assets/157e0c1d-b29e-4214-bb01-0c8ece000155)
 
 
-### **Explicação do Código Ajustado**
+### **Explicação do Diagrama**
 
 Aplicação de E-commerce: Contém todos os casos de uso relacionados ao Cliente, que incluem:
 
