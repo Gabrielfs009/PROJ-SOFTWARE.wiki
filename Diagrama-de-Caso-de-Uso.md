@@ -9,20 +9,19 @@ Aplicação de E-commerce: Contém todos os casos de uso relacionados ao Cliente
 
 * Realizar Compra: Casos de uso incluídos no fluxo de compra:
 
-       * Navegar Produtos
+   * Navegar Produtos
 
-       * Adicionar ao Carrinho
+   * Adicionar ao Carrinho
 
-       * Realizar Pagamento (com a Instituição Financeira como ator secundário)
+   * Realizar Pagamento (com a Instituição Financeira como ator secundário)
 
-       * Confirmar Pedido
+   * Confirmar Pedido
 
-       * Confirmar Entrega
+   * Confirmar Entrega
 
 * Avaliar Compra: Permite ao cliente avaliar a experiência de compra e produtos.
-
 * Administração do E-commerce: Esta área é exclusiva para o Admin e inclui os casos de uso administrativos:
 
-Gerenciar Produtos e Estoque: Atualizações, adições ou remoções de produtos.
-Monitorar Pedidos: Supervisão do status e progresso dos pedidos.
-Confirmar Envio: Confirmação do envio dos pedidos após o processamento.
+  * Gerenciar Produtos e Estoque: Atualizações, adições ou remoções de produtos.
+  * Monitorar Pedidos: Supervisão do status e progresso dos pedidos.
+  * Confirmar Envio: Confirmação do envio dos pedidos após o processamento.
