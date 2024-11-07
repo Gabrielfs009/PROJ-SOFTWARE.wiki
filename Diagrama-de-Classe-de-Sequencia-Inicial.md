@@ -1,5 +1,6 @@
 ## Diagrama Inicial
-![inicial](https://github.com/user-attachments/assets/d5855373-ec13-4aeb-b0b3-d4bb92dc360d)
+![bLNBRjim4BppAnOvjGV_G00NCGmNo25100Ez53rif7L2W29LaZAA_atHGqyzvHFqOrrIf4J9Zw0-IUBCSdTcIDyvZzPtZH9OUMDXgoHfJwBbhxAIBMeFDtlfF3K8DS5kLPcc8LlH3Q23NNwR4xPehTIl9Z2sfcajkWZFtvTet_zIvYN2dwofEsyotcDOkDZE4xvWmmsR21_VvlXxxRpqdUp_zByDV9OQTKNIOkJ](https://github.com/user-attachments/assets/ae529a78-af7e-4e6c-9fa3-a340cead81df)
+
 
 ## Detalhes
 
