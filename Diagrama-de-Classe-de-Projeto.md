@@ -1,52 +1,58 @@
 ### Diagrama
 
-![bLPTRjim37uFa3luCGEM2mX3qI5BWG73aAtT0LXRIJZenwKaFspOWNQENMoqBTcounHfdcIJ8Zz-_4ZdtdaW7xHQhqe5pXKxXT9uMVnUhmh-RGkiH876fqTZjHJ5eoSqf_HEQa1ryT9KacHfv-yXU4w09T3cdIYUhLKIJ3AIRD01xQok2LfxOx4QRZQWyDBuPxrAu3zM6isRe6jhq5i2EiWAA-iMm-vBgxMaCcE](https://github.com/user-attachments/assets/7b6c19ce-20f3-4f6b-8c2a-a3573695b744)
+![dLRRRjGm47rVQV_1RwGg_G6hMXLjGK8ggBJ0-pJnfaQ-R6qd810VWtX0VU0hziSO9uvpDRtisoPZppapPyxap3emhf9YlNf1jWAiPPOKZ1HQ7lughjUht3yabqONbTFazBHxizcG7-iLmTy9uGKbNBdkhzAIKNBj35TbzsnlMAufsGaDCUwk0kLu0GLxRPs-gzZWbcDICyDtF0TppkrUAtx3HHER7L5oexLWeBf](https://github.com/user-attachments/assets/a83c5184-7c7f-4563-8fe3-166f4aeae6a0)
 
-### Explicação do Diagrama de Classe:
+### Explicação do Diagrama de Classes de Projeto
 
-1. **Cliente**:
-   - Atributos como `id`, `nome`, `email`, `endereco`.
-   - Métodos como `autenticar()`, `revisarCompra()`, e `avaliarCompra()`.
+#### **Classes de Domínio (Modelo de Dados e Regras de Negócio)**
 
-2. **Admin**:
-   - Responsável por monitorar os pedidos através do método `monitorarPedidos()`.
+1. **Produto**: Representa o modelo de produto com atributos como `id`, `nome`, `preco`, `quantidadeEstoque` e métodos para verificar a disponibilidade e ajustar a quantidade no estoque.
+   - Métodos: `verificarDisponibilidade()`, `ajustarQuantidade()`.
 
-3. **Ecommerce**:
-   - Classe principal que coordena a interação entre o cliente, o carrinho, o estoque, o pagamento, a notificação e o log.
-   - Métodos incluem `processarCompra()`, `verificarEstoque()`, `notificarCliente()` e `registrarFalha()`.
+2. **Cliente**: Contém informações sobre o cliente, como `id`, `nome`, `email`, `endereco`, além dos métodos para autenticar e revisar a compra.
+   - Métodos: `autenticar()`, `revisarCompra()`, `avaliarCompra()`.
 
-4. **Carrinho**:
-   - Contém a lista de produtos selecionados e permite métodos como `adicionarProduto()`, `confirmarProduto()`, `calcularTotal()` e `visualizarResumo()`.
+3. **Carrinho**: Responsável por armazenar os produtos adicionados à compra. Tem métodos para adicionar produtos, confirmar, calcular o total e visualizar o resumo da compra.
+   - Métodos: `adicionarProduto()`, `confirmarProduto()`, `calcularTotal()`, `visualizarResumo()`.
 
-5. **Produto**:
-   - Representa os produtos disponíveis no sistema, com atributos como `id`, `nome`, `preco`, `quantidadeEstoque` e métodos como `verificarDisponibilidade()`.
+4. **Estoque**: Gerencia a disponibilidade dos produtos no sistema de estoque, validando a quantidade, ajustando e reservando produtos.
+   - Métodos: `validarQuantidade()`, `ajustarQuantidade()`, `reservarProduto()`.
 
-6. **Estoque**:
-   - Responsável por gerenciar os produtos no estoque, com métodos como `validarQuantidade()`, `ajustarQuantidade()`, e `reservarProduto()`.
+5. **Pagamento**: Representa o sistema de pagamento, processando a transação e registrando tentativas de pagamento.
+   - Métodos: `processarPagamento()`, `registrarTentativa()`.
 
-7. **Pagamento**:
-   - Representa o sistema de pagamento, com métodos como `processarPagamento()` e `registrarTentativa()`.
+6. **Instituicao**: Representa a instituição financeira que autoriza ou nega os pagamentos.
+   - Métodos: `autorizarPagamento()`.
 
-8. **Instituicao**:
-   - Representa a instituição financeira que autoriza os pagamentos com o método `autorizarPagamento()`.
+7. **Notificacao**: Envia notificações para o cliente, como confirmação de pagamento e envio de pedido.
+   - Métodos: `enviarNotificacao()`.
 
-9. **Notificacao**:
-   - Envia notificações ao cliente, com o método `enviarNotificacao()`.
+8. **Log**: Registra eventos importantes do sistema, como falhas ou sucesso de pagamentos.
+   - Métodos: `registrarLog()`.
 
-10. **Log**:
-   - Registra eventos no sistema com o método `registrarLog()`.
+#### **Classes de Controle (Lógica de Controle)**
 
-11. **Autenticacao**:
-   - Gerencia o processo de autenticação do cliente com métodos como `autenticarUsuario()` e `manterSessao()`.
+1. **EcommerceController**: Coordena o fluxo da compra no e-commerce, gerenciando o carrinho, estoque, pagamento, notificações e log. 
+   - Métodos: `processarCompra()`, `verificarEstoque()`, `notificarCliente()`, `registrarFalha()`.
+
+2. **AutenticacaoController**: Controla a autenticação do cliente e a manutenção da sessão.
+   - Métodos: `autenticarUsuario()`, `manterSessao()`.
+
+#### **Classes de Fronteira (Interface com o Usuário)**
+
+1. **EcommerceView**: A interface de usuário para o cliente, exibindo produtos, resumo da compra e mensagens de erro ou sucesso. Também obtém informações de pagamento.
+   - Métodos: `mostrarProdutos()`, `exibirResumoCompra()`, `exibirMensagem()`, `obterDadosPagamento()`, `solicitarAutenticacao()`.
+
+2. **AdminView**: Interface de usuário para o administrador, permitindo monitorar o status dos pedidos.
+   - Métodos: `monitorarPedidos()`, `exibirStatusPedido()`.
 
 ### Relacionamentos:
-- **Cliente** interage com o **Ecommerce**.
-- **Ecommerce** possui o **Carrinho**, **Estoque**, **Pagamento**, **Notificacao**, **Log**, e **Autenticacao**.
-- **Carrinho** contém **Produto**.
-- **Estoque** contém **Produto**.
-- **Pagamento** solicita **Instituicao** para autorização.
-- **Autenticacao** valida o **Cliente**.
-- **Notificacao** envia mensagens para o **Cliente**.
 
-### Detalhes:
-Este diagrama de classe representa as entidades centrais no processo de compra de um e-commerce, com a responsabilidade de cada classe claramente definida. A interação entre as classes foi mapeada com base nas ações descritas no diagrama de sequência anterior.
+- **Cliente** interage com o **EcommerceController**, que gerencia o **Carrinho**, **Estoque**, **Pagamento**, **Notificacao**, **Log** e **AutenticacaoController**.
+- **Carrinho** contém **Produto**, e **Estoque** também contém **Produto**.
+- **Pagamento** solicita autorização de **Instituicao** para concluir a transação.
+- **AutenticacaoController** valida o **Cliente**.
+- **EcommerceView** e **AdminView** são as interfaces com o usuário e interagem com o **EcommerceController** para realizar as operações necessárias.
+
+Este diagrama de classes de projeto organiza as entidades em categorias, utilizando estereótipos para separar as responsabilidades de **Fronteira**, **Controller** e **Domínio** no sistema de e-commerce.
+
