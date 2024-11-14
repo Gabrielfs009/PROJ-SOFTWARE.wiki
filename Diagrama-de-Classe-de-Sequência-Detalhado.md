@@ -27,5 +27,3 @@
    - Se o pagamento for recusado, o **Ecommerce** solicita um novo método de pagamento.
 5. O **Ecommerce** prepara o envio e envia uma notificação de conclusão da compra.
 6. O **Cliente** recebe um pedido de avaliação, envia a avaliação e o **Ecommerce** confirma o recebimento.
-
-Este diagrama representa um fluxo completo de compra em um sistema de e-commerce, incluindo navegação, autenticação, validação de estoque, processamento de pagamento e conclusão da compra.
